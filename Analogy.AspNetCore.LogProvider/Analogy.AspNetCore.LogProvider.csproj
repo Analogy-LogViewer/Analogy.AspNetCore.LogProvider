@@ -8,7 +8,7 @@
 		<Description>Custom logging provider in Asp.Net Core that write logs to Analogy Log Server</Description>
 		<Copyright>Lior Banai 2020-2027</Copyright>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
-		<VersionPrefix>10.0.0.1</VersionPrefix>
+		<VersionPrefix>10.0.2</VersionPrefix>
 		<VersionSuffix></VersionSuffix>
 		<RepositoryUrl>https://github.com/Analogy-LogViewer/Analogy.AspNetCore.LogProvider</RepositoryUrl>
 		<PackageProjectUrl>https://github.com/Analogy-LogViewer/Analogy.AspNetCore.LogProvider</PackageProjectUrl>
@@ -31,10 +31,6 @@
 	</ItemGroup>
 	<!-- Analyzers (Roslyn, Meziantou, StyleCop, ...) -->
 	<ItemGroup>
-		<PackageReference Include="Microsoft.CodeAnalysis.CSharp.CodeStyle">
-			<PrivateAssets>all</PrivateAssets>
-			<IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
-		</PackageReference>
 		<PackageReference Include="Meziantou.Analyzer">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
