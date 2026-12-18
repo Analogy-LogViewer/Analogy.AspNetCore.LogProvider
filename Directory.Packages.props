@@ -9,7 +9,7 @@
     <PackageVersion Include="Google.Protobuf" Version="3.37.0" />
     <PackageVersion Include="Grpc.Net.Client" Version="2.85.0" />
     <PackageVersion Include="Meziantou.Analyzer" Version="3.0.357" />
-    <PackageVersion Include="Meziantou.Polyfill" Version="1.0.174" />
+    <PackageVersion Include="Meziantou.Polyfill" Version="1.0.176" />
     <PackageVersion Include="Microsoft.Bcl.HashCode" Version="6.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="11.0.1" />
